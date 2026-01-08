@@ -1,0 +1,89 @@
+2026-01-08 10:28:53,685 - INFO - Attempting DOI 10.1017/s0140525x12000477 with tool: cambridge
+2026-01-08 10:28:57,642 - INFO - Success with cambridge for DOI 10.1017/s0140525x12000477 -> sources/library\10.1017_s0140525x12000477.pdf
+2026-01-08 10:28:58,217 - INFO - Attempting DOI 10.1017/s0003598x00095521 with tool: cambridge
+2026-01-08 10:29:00,252 - INFO - Success with cambridge for DOI 10.1017/s0003598x00095521 -> sources/library\10.1017_s0003598x00095521.pdf
+2026-01-08 10:29:00,819 - INFO - Attempting DOI 10.15184/aqy.2018.125 with tool: unpaywall
+2026-01-08 10:29:00,820 - WARNING - Tool unpaywall failed for DOI 10.15184/aqy.2018.125: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:00,820 - INFO - Attempting DOI 10.15184/aqy.2018.125 with tool: crossref_tdm
+2026-01-08 10:29:00,881 - WARNING - Tool crossref_tdm failed for DOI 10.15184/aqy.2018.125: No PDF link found via CrossRef for DOI 10.15184/aqy.2018.125
+2026-01-08 10:29:00,882 - ERROR - All download methods failed for DOI 10.15184/aqy.2018.125.
+2026-01-08 10:29:01,440 - INFO - Attempting DOI 10.32614/r.manuals with tool: unpaywall
+2026-01-08 10:29:01,440 - WARNING - Tool unpaywall failed for DOI 10.32614/r.manuals: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:01,440 - INFO - Attempting DOI 10.32614/r.manuals with tool: crossref_tdm
+2026-01-08 10:29:01,500 - WARNING - Tool crossref_tdm failed for DOI 10.32614/r.manuals: No PDF link found via CrossRef for DOI 10.32614/r.manuals
+2026-01-08 10:29:01,500 - ERROR - All download methods failed for DOI 10.32614/r.manuals.
+2026-01-08 10:29:02,073 - INFO - Attempting DOI 10.2307/971914 with tool: cambridge
+2026-01-08 10:29:05,020 - WARNING - Tool cambridge failed for DOI 10.2307/971914: Could not find PDF link on the Cambridge article page.
+2026-01-08 10:29:05,021 - INFO - Attempting DOI 10.2307/971914 with tool: unpaywall
+2026-01-08 10:29:05,022 - WARNING - Tool unpaywall failed for DOI 10.2307/971914: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:05,022 - ERROR - All download methods failed for DOI 10.2307/971914.
+2026-01-08 10:29:05,594 - INFO - Attempting DOI 10.5860/choice.28-4581 with tool: unpaywall
+2026-01-08 10:29:05,595 - WARNING - Tool unpaywall failed for DOI 10.5860/choice.28-4581: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:05,595 - INFO - Attempting DOI 10.5860/choice.28-4581 with tool: crossref_tdm
+2026-01-08 10:29:05,688 - WARNING - Tool crossref_tdm failed for DOI 10.5860/choice.28-4581: No PDF link found via CrossRef for DOI 10.5860/choice.28-4581
+2026-01-08 10:29:05,688 - ERROR - All download methods failed for DOI 10.5860/choice.28-4581.
+2026-01-08 10:29:06,253 - INFO - Attempting DOI 10.1006/meth.2001.1262 with tool: unpaywall
+2026-01-08 10:29:06,253 - WARNING - Tool unpaywall failed for DOI 10.1006/meth.2001.1262: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:06,253 - INFO - Attempting DOI 10.1006/meth.2001.1262 with tool: elsevier
+2026-01-08 10:29:06,255 - WARNING - Tool elsevier failed for DOI 10.1006/meth.2001.1262: ELSEVIER_API_KEY is not set. Please configure your Elsevier API key.
+2026-01-08 10:29:06,255 - ERROR - All download methods failed for DOI 10.1006/meth.2001.1262.
+2026-01-08 10:29:06,825 - INFO - Attempting DOI 10.3758/bf03193146 with tool: springerpdf
+2026-01-08 10:29:07,605 - INFO - Success with springerpdf for DOI 10.3758/bf03193146 -> sources/library\10.3758_bf03193146.pdf
+2026-01-08 10:29:08,181 - INFO - Attempting DOI 10.1086/489101 with tool: unpaywall
+2026-01-08 10:29:08,181 - WARNING - Tool unpaywall failed for DOI 10.1086/489101: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:08,182 - INFO - Attempting DOI 10.1086/489101 with tool: crossref_tdm
+2026-01-08 10:29:08,247 - WARNING - Tool crossref_tdm failed for DOI 10.1086/489101: No PDF link found via CrossRef for DOI 10.1086/489101
+2026-01-08 10:29:08,247 - ERROR - All download methods failed for DOI 10.1086/489101.
+2026-01-08 10:29:08,815 - INFO - Attempting DOI 10.1086/adx.5.4.27947691 with tool: unpaywall
+2026-01-08 10:29:08,815 - WARNING - Tool unpaywall failed for DOI 10.1086/adx.5.4.27947691: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:08,815 - INFO - Attempting DOI 10.1086/adx.5.4.27947691 with tool: crossref_tdm
+2026-01-08 10:29:08,884 - WARNING - Tool crossref_tdm failed for DOI 10.1086/adx.5.4.27947691: No PDF link found via CrossRef for DOI 10.1086/adx.5.4.27947691
+2026-01-08 10:29:08,884 - ERROR - All download methods failed for DOI 10.1086/adx.5.4.27947691.
+2026-01-08 10:29:09,459 - INFO - Attempting DOI 10.31178/cicsa.2023.9.8 with tool: unpaywall
+2026-01-08 10:29:09,459 - WARNING - Tool unpaywall failed for DOI 10.31178/cicsa.2023.9.8: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:09,459 - INFO - Attempting DOI 10.31178/cicsa.2023.9.8 with tool: crossref_tdm
+2026-01-08 10:29:09,519 - WARNING - Tool crossref_tdm failed for DOI 10.31178/cicsa.2023.9.8: No PDF link found via CrossRef for DOI 10.31178/cicsa.2023.9.8
+2026-01-08 10:29:09,519 - ERROR - All download methods failed for DOI 10.31178/cicsa.2023.9.8.
+2026-01-08 10:29:10,084 - INFO - Attempting DOI 10.5744/upfj with tool: unpaywall
+2026-01-08 10:29:10,084 - WARNING - Tool unpaywall failed for DOI 10.5744/upfj: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:10,084 - INFO - Attempting DOI 10.5744/upfj with tool: crossref_tdm
+2026-01-08 10:29:10,145 - WARNING - Tool crossref_tdm failed for DOI 10.5744/upfj: No PDF link found via CrossRef for DOI 10.5744/upfj
+2026-01-08 10:29:10,145 - ERROR - All download methods failed for DOI 10.5744/upfj.
+2026-01-08 10:29:10,714 - INFO - Attempting DOI 10.1007/978-1-4419-0465-2_1287 with tool: unpaywall
+2026-01-08 10:29:10,715 - WARNING - Tool unpaywall failed for DOI 10.1007/978-1-4419-0465-2_1287: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:10,715 - INFO - Attempting DOI 10.1007/978-1-4419-0465-2_1287 with tool: crossref_tdm
+2026-01-08 10:29:10,776 - WARNING - Tool crossref_tdm failed for DOI 10.1007/978-1-4419-0465-2_1287: No PDF link found via CrossRef for DOI 10.1007/978-1-4419-0465-2_1287
+2026-01-08 10:29:10,776 - ERROR - All download methods failed for DOI 10.1007/978-1-4419-0465-2_1287.
+2026-01-08 10:29:11,353 - INFO - Attempting DOI 10.1017/s0140525x11000446 with tool: cambridge
+2026-01-08 10:29:15,261 - INFO - Success with cambridge for DOI 10.1017/s0140525x11000446 -> sources/library\10.1017_s0140525x11000446.pdf
+2026-01-08 10:29:15,835 - INFO - Attempting DOI 10.1016/s0921-8890(02)00372-x with tool: unpaywall
+2026-01-08 10:29:15,835 - WARNING - Tool unpaywall failed for DOI 10.1016/s0921-8890(02)00372-x: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:15,836 - INFO - Attempting DOI 10.1016/s0921-8890(02)00372-x with tool: elsevier
+2026-01-08 10:29:15,836 - WARNING - Tool elsevier failed for DOI 10.1016/s0921-8890(02)00372-x: ELSEVIER_API_KEY is not set. Please configure your Elsevier API key.
+2026-01-08 10:29:15,836 - ERROR - All download methods failed for DOI 10.1016/s0921-8890(02)00372-x.
+2026-01-08 10:29:16,416 - INFO - Attempting DOI 10.1177/135918359600100301 with tool: unpaywall
+2026-01-08 10:29:16,416 - WARNING - Tool unpaywall failed for DOI 10.1177/135918359600100301: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:16,416 - INFO - Attempting DOI 10.1177/135918359600100301 with tool: crossref_tdm
+2026-01-08 10:29:16,562 - WARNING - Tool crossref_tdm failed for DOI 10.1177/135918359600100301: Failed to download https://journals.sagepub.com/doi/pdf/10.1177/135918359600100301 (status code: 403)
+2026-01-08 10:29:16,562 - ERROR - All download methods failed for DOI 10.1177/135918359600100301.
+2026-01-08 10:29:17,126 - INFO - Attempting DOI 10.5744/florida/9780813066226.003.0016 with tool: unpaywall
+2026-01-08 10:29:17,126 - WARNING - Tool unpaywall failed for DOI 10.5744/florida/9780813066226.003.0016: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:17,126 - INFO - Attempting DOI 10.5744/florida/9780813066226.003.0016 with tool: crossref_tdm
+2026-01-08 10:29:17,184 - WARNING - Tool crossref_tdm failed for DOI 10.5744/florida/9780813066226.003.0016: No PDF link found via CrossRef for DOI 10.5744/florida/9780813066226.003.0016
+2026-01-08 10:29:17,184 - ERROR - All download methods failed for DOI 10.5744/florida/9780813066226.003.0016.
+2026-01-08 10:29:17,755 - INFO - Attempting DOI 10.5744/florida/9780813066226.003.0001 with tool: unpaywall
+2026-01-08 10:29:17,755 - WARNING - Tool unpaywall failed for DOI 10.5744/florida/9780813066226.003.0001: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:17,755 - INFO - Attempting DOI 10.5744/florida/9780813066226.003.0001 with tool: crossref_tdm
+2026-01-08 10:29:17,816 - WARNING - Tool crossref_tdm failed for DOI 10.5744/florida/9780813066226.003.0001: No PDF link found via CrossRef for DOI 10.5744/florida/9780813066226.003.0001
+2026-01-08 10:29:17,816 - ERROR - All download methods failed for DOI 10.5744/florida/9780813066226.003.0001.
+2026-01-08 10:29:18,382 - INFO - Attempting DOI 10.1080/08941920050114592 with tool: unpaywall
+2026-01-08 10:29:18,382 - WARNING - Tool unpaywall failed for DOI 10.1080/08941920050114592: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:18,382 - INFO - Attempting DOI 10.1080/08941920050114592 with tool: crossref_tdm
+2026-01-08 10:29:18,443 - WARNING - Tool crossref_tdm failed for DOI 10.1080/08941920050114592: No PDF link found via CrossRef for DOI 10.1080/08941920050114592
+2026-01-08 10:29:18,443 - ERROR - All download methods failed for DOI 10.1080/08941920050114592.
+2026-01-08 10:29:19,010 - INFO - Attempting DOI 10.1017/cbo9780511812507 with tool: unpaywall
+2026-01-08 10:29:19,010 - WARNING - Tool unpaywall failed for DOI 10.1017/cbo9780511812507: UNPAYWALL_EMAIL is not set. Please set this to use Unpaywall.
+2026-01-08 10:29:19,010 - INFO - Attempting DOI 10.1017/cbo9780511812507 with tool: crossref_tdm
+2026-01-08 10:29:19,074 - WARNING - Tool crossref_tdm failed for DOI 10.1017/cbo9780511812507: No PDF link found via CrossRef for DOI 10.1017/cbo9780511812507
+2026-01-08 10:29:19,075 - ERROR - All download methods failed for DOI 10.1017/cbo9780511812507.
+2026-01-08 10:57:04,340 - INFO - Attempting DOI 10.1017/s0140525x12000477 with tool: cambridge
